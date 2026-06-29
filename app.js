@@ -9,6 +9,47 @@
     "2402141201024",
     "2402141201048",
   ]);
+  const QUESTION_TEXT_OVERRIDES = {
+    "历史唯物主义认为，是推动人类社会发展最活跃最具有革命性的因素……":
+      "历史唯物主义认为，(  )是推动人类社会发展最活跃最具有革命性的因素……",
+    "，是开启改革开放事业的思想前提，也是新时代全面深化改革开放的思想前提。":
+      "(  )是开启改革开放事业的思想前提，也是新时代全面深化改革开放的思想前提。",
+    "是基本经济制度的基础，决定分配方式和资源配置方式……":
+      "(  )是基本经济制度的基础，决定分配方式和资源配置方式……",
+    "是社会主义现代化强国的根基。":
+      "(  )是社会主义现代化强国的根基。",
+    "要推进以为核心的新型城镇化，加快农业转移人口市民化。":
+      "要推进以(  )为核心的新型城镇化，加快农业转移人口市民化。",
+    "要把作为根本标准，审视我们的各项改革开放措施，哪里不符合人民需要，哪里就需要调整……":
+      "要把(  )作为根本标准，审视我们的各项改革开放措施，哪里不符合人民需要，哪里就需要调整……",
+    "中国将坚持实施对外开放，坚持走中国式现代化道路，建设更高水平开放型经济新体制……":
+      "中国将坚持实施对外开放，坚持走中国式现代化道路，建设(  )开放型经济新体制……",
+    "人才强国战略，就是要牢固树立资源是第一资源的理念……":
+      "人才强国战略，就是要牢固树立(  )资源是第一资源的理念……",
+    "育人的根本在于。": "育人的根本在于(  )。",
+    "是国家强盛之基、安全之要。": "(  )是国家强盛之基、安全之要。",
+    "全过程人民民主是的统一。": "全过程人民民主是(  )的统一。",
+    "，三者相互联系、内在统一，是法治中国建设的三大支柱。":
+      "(  )三者相互联系、内在统一，是法治中国建设的三大支柱。",
+    "举旗帜，就是要高举的旗帜，坚持不懈用习近平新时代中国特色社会主义思想武装全党、教育人民、推动工作……":
+      "举旗帜，就是要高举(  )的旗帜，坚持不懈用习近平新时代中国特色社会主义思想武装全党、教育人民、推动工作……",
+    "，消除绝对贫困，是全面建成小康社会的底线任务,是必须抓紧抓好的第一民生工程。":
+      "(  )，消除绝对贫困，是全面建成小康社会的底线任务，是必须抓紧抓好的第一民生工程。",
+    "，是当代中国文艺的崇高使命。": "(  )，是当代中国文艺的崇高使命。",
+    "健全的生态环境保护体系。": "健全(  )的生态环境保护体系。",
+    "总体国家安全观的关键是。": "总体国家安全观的关键是(  )。",
+    "是国家安全的根本。": "(  )是国家安全的根本。",
+    "维护意识形态安全，就是要毫不动摇坚持和巩固在意识形态领域的指导地位……":
+      "维护意识形态安全，就是要毫不动摇坚持和巩固(  )在意识形态领域的指导地位……",
+    "，是全面建设社会主义现代化国家的重要内容和重要保障。":
+      "(  )，是全面建设社会主义现代化国家的重要内容和重要保障。",
+    "，是治军带兵的铁律，也是建设强大军队的基本规律。":
+      "(  )，是治军带兵的铁律，也是建设强大军队的基本规律。",
+    "“一国两制”的根本宗旨是。": "“一国两制”的根本宗旨是(  )。",
+    "走和平发展道路是由决定的。": "走和平发展道路是由(  )决定的。",
+    "是党的根本性建设。": "(  )是党的根本性建设。",
+    "，是党的政治建设的首要任务。": "(  )，是党的政治建设的首要任务。",
+  };
 
   const loginView = document.getElementById("loginView");
   const appView = document.getElementById("appView");
@@ -164,6 +205,14 @@
       .join(",");
   }
 
+  function getDisplayQuestionText(question) {
+    return QUESTION_TEXT_OVERRIDES[question.question] || question.question;
+  }
+
+  function sanitizeOptionText(text) {
+    return String(text).replace(/\s*《习近平新时代中国特色社会主义思想概论》[^ ]*$/u, "").trim();
+  }
+
   function getLiveStats() {
     const answered = state.exam.filter((item) => getSelectedSet(item.id).size > 0).length;
     const score = state.exam.filter((item) => judge(item).isCorrect).length;
@@ -204,7 +253,7 @@
             ${question.type === "single" ? "单选题" : "多选题"}
           </span>
         </div>
-        <h3 class="question-title">${escapeHtml(question.question)}</h3>
+        <h3 class="question-title">${escapeHtml(getDisplayQuestionText(question))}</h3>
         <div class="options">
           ${question.options
             .map((option) => {
@@ -227,7 +276,7 @@
                     value="${option.originalKey}"
                     ${checked ? "checked" : ""}
                   />
-                  <span><strong>${option.label}.</strong> ${escapeHtml(option.text)}</span>
+                  <span><strong>${option.label}.</strong> ${escapeHtml(sanitizeOptionText(option.text))}</span>
                 </label>
               `;
             })
@@ -323,7 +372,7 @@
         score += 1;
       } else {
         wrongQuestions.push({
-          question: question.question,
+          question: getDisplayQuestionText(question),
           userAnswer: selected.length ? formatDisplayedAnswer(question, selected) : "未作答",
           correctAnswer: formatDisplayedAnswer(question, question.answer),
         });
