@@ -206,11 +206,26 @@
   }
 
   function getDisplayQuestionText(question) {
-    return QUESTION_TEXT_OVERRIDES[question.question] || question.question;
+    return ensureQuestionBlank(QUESTION_TEXT_OVERRIDES[question.question] || question.question);
   }
 
   function sanitizeOptionText(text) {
     return String(text).replace(/\s*《习近平新时代中国特色社会主义思想概论》[^ ]*$/u, "").trim();
+  }
+
+  function ensureQuestionBlank(text) {
+    const normalized = String(text).trim();
+    if (/[（(]\s*[）)]/.test(normalized) || /（\s*）/.test(normalized) || /（  ）/.test(normalized)) {
+      return normalized;
+    }
+
+    const trailingPunctuationMatch = normalized.match(/^(.*?)([。！？；：…]+)$/u);
+    if (trailingPunctuationMatch) {
+      const [, body, punctuation] = trailingPunctuationMatch;
+      return `${body}（  ）${punctuation}`;
+    }
+
+    return `${normalized}（  ）`;
   }
 
   function getLiveStats() {
