@@ -11,7 +11,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "（  ）是完成新时代目标任务的必然要求。"
   },
   {
     "sourceNumber": 2,
@@ -25,7 +26,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "历史唯物主义认为，（  ）是推动人类社会发展最活跃最具有革命性的因素……"
   },
   {
     "sourceNumber": 3,
@@ -39,7 +41,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "党的二十大围绕全面建成社会主义现代化强国、（  ）全面推进中华民族伟大复兴的中心任务，对全面深化改革开放作出新的部署。"
   },
   {
     "sourceNumber": 4,
@@ -53,7 +56,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "（  ）召开的中央经济工作会议对习近平经济思想首次作出概括。"
   },
   {
     "sourceNumber": 5,
@@ -67,7 +71,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "我国经济已由高速增长阶段转向（  ）。"
   },
   {
     "sourceNumber": 6,
@@ -81,7 +86,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "（  ），是开启改革开放事业的思想前提，也是新时代全面深化改革开放的思想前提。"
   },
   {
     "sourceNumber": 7,
@@ -95,7 +101,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "（  ）是基本经济制度的基础，决定分配方式和资源配置方式……"
   },
   {
     "sourceNumber": 8,
@@ -109,7 +116,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）是把握未来发展主动权的先手棋，不是被迫之举和权宜之计。"
   },
   {
     "sourceNumber": 9,
@@ -123,7 +131,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）是社会主义现代化强国的根基。"
   },
   {
     "sourceNumber": 10,
@@ -137,7 +146,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "要推进以（  ）为核心的新型城镇化，加快农业转移人口市民化。"
   },
   {
     "sourceNumber": 1,
@@ -153,7 +163,8 @@ window.questionBank = [
       "A",
       "C",
       "D"
-    ]
+    ],
+    "displayQuestion": "新时代的改革开放是全方位、深层次、根本性的，取得的成就是（  ）的。"
   },
   {
     "sourceNumber": 2,
@@ -168,7 +179,8 @@ window.questionBank = [
     "answer": [
       "B",
       "C"
-    ]
+    ],
+    "displayQuestion": "要把（  ）作为根本标准，审视我们的各项改革开放措施，哪里不符合人民需要，哪里就需要调整……"
   },
   {
     "sourceNumber": 3,
@@ -184,7 +196,8 @@ window.questionBank = [
       "A",
       "B",
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）是我国社会主义现代化建设的三个重要支点。"
   },
   {
     "sourceNumber": 4,
@@ -200,7 +213,8 @@ window.questionBank = [
       "A",
       "B",
       "C"
-    ]
+    ],
+    "displayQuestion": "中国将坚持实施（  ）对外开放，坚持走中国式现代化道路，建设更高水平开放型经济新体制……"
   },
   {
     "sourceNumber": 5,
@@ -216,7 +230,8 @@ window.questionBank = [
       "A",
       "B",
       "C"
-    ]
+    ],
+    "displayQuestion": "针对国际金融危机后世界经济低迷、我国经济下行压力加大，提出我国经济发展正处在（  ）“三期叠加”阶段，进入了新常态。"
   },
   {
     "sourceNumber": 1,
@@ -230,7 +245,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "全面建设社会主义现代化国家，教育是根本，（  ）是关键，人才是基础。"
   },
   {
     "sourceNumber": 2,
@@ -244,7 +260,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "人才强国战略，就是要牢固树立（  ）资源是第一资源的理念……"
   },
   {
     "sourceNumber": 3,
@@ -258,7 +275,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "育人的根本在于（  ）。"
   },
   {
     "sourceNumber": 4,
@@ -272,7 +290,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "（  ）是落实立德树人根本任务的关键课程，要坚持不懈传播马克思主义科学理论，用党的创新理论武装学生，不断提高学生思想水平、政治觉悟、道德品质。"
   },
   {
     "sourceNumber": 5,
@@ -286,7 +305,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "（  ）是国家强盛之基、安全之要。"
   },
   {
     "sourceNumber": 6,
@@ -300,7 +320,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "人民民主是社会主义的生命，（  ）是社会主义民主政治的本质属性。"
   },
   {
     "sourceNumber": 7,
@@ -314,7 +335,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "习近平指出：“我们党自成立之日起就致力于建设（  ）的新社会，提出了关于未来国家制度的主张，并领导人民为之进行斗争。”"
   },
   {
     "sourceNumber": 8,
@@ -328,7 +350,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "社会主义现代化是（  ），必然要求具有高度发达的民主政治，以实现好、维护好、发展好最广大人民根本利益为出发点和落脚点，保障人民当家作主，不断推动人的全面发展。"
   },
   {
     "sourceNumber": 9,
@@ -342,7 +365,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）把“发展全过程人民民主”作为习近平新时代中国特色社会主义思想的重要内容。"
   },
   {
     "sourceNumber": 10,
@@ -356,7 +380,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）是我国的根本政治制度，是符合我国国情和实际、体现社会主义国家性质、保证人民当家作主、保障实现中华民族伟大复兴的好制度，是我们党领导人民在人类政治制度史上的伟大创造。"
   },
   {
     "sourceNumber": 1,
@@ -372,7 +397,8 @@ window.questionBank = [
       "A",
       "C",
       "D"
-    ]
+    ],
+    "displayQuestion": "实施（  ），是增强综合国力、满足人民群众美好生活需要的必然要求"
   },
   {
     "sourceNumber": 2,
@@ -388,7 +414,8 @@ window.questionBank = [
       "A",
       "B",
       "D"
-    ]
+    ],
+    "displayQuestion": "自主创新，就是从增强国家创新能力出发，加强（  ），确保国家拥有自主可控的科技创新能力。"
   },
   {
     "sourceNumber": 3,
@@ -405,7 +432,8 @@ window.questionBank = [
       "B",
       "C",
       "D"
-    ]
+    ],
+    "displayQuestion": "全面建设社会主义现代化国家，必须坚持党管人才原则，（  ），培养造就大批德才兼备的高素质人才，聚天下英才而用之，推动我国由人才大国迈向人才强国。"
   },
   {
     "sourceNumber": 4,
@@ -421,7 +449,8 @@ window.questionBank = [
       "A",
       "B",
       "C"
-    ]
+    ],
+    "displayQuestion": "中国特色社会主义政治制度是由（  ）等组成的制度体系。"
   },
   {
     "sourceNumber": 5,
@@ -436,7 +465,8 @@ window.questionBank = [
     "answer": [
       "A",
       "B"
-    ]
+    ],
+    "displayQuestion": "全过程人民民主是（  ）的统一。"
   },
   {
     "sourceNumber": 1,
@@ -450,7 +480,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）通过《中共中央关于全面推进依法治国若干重大问题的决定》，规划了全面依法治国的总蓝图、路线图、施工图。"
   },
   {
     "sourceNumber": 2,
@@ -464,7 +495,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）是中国特色社会主义法治体系的理论指导和学理支撑，是全面推进依法治国的行动指南。"
   },
   {
     "sourceNumber": 3,
@@ -478,7 +510,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "推进全面依法治国，根本目的是依法保障（  ）权益。"
   },
   {
     "sourceNumber": 4,
@@ -492,7 +525,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "（  ）明确提出形成中国特色社会主义法律体系的重大任务。"
   },
   {
     "sourceNumber": 5,
@@ -506,7 +540,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "法律规范体系是以（  ）为核心，由部门齐全、结构严谨、内部协调、体例科学、调整有效的法律规范所构成的有机整体。"
   },
   {
     "sourceNumber": 6,
@@ -520,7 +555,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）首次提出“推进法治中国建设”的目标并作出重大任务部署，更加突出法治国家、法治政府、法治社会的有机统一"
   },
   {
     "sourceNumber": 7,
@@ -534,7 +570,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "到（  ），法治国家、法治政府、法治社会基本建成，中国特色社会主义法治体系基本形成"
   },
   {
     "sourceNumber": 8,
@@ -548,7 +585,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "（  ）是更基础、更广泛、更深厚的自信，是一个国家、一个民族发展中最基本、最深沉、最持久的力量。"
   },
   {
     "sourceNumber": 9,
@@ -562,7 +600,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "（  ）是我们坚定文化自信的深厚基础。"
   },
   {
     "sourceNumber": 10,
@@ -576,7 +615,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "（  ）是文化的生命所在，是文化的本质特征。"
   },
   {
     "sourceNumber": 1,
@@ -591,7 +631,8 @@ window.questionBank = [
     "answer": [
       "A",
       "B"
-    ]
+    ],
+    "displayQuestion": "中国特色社会主义法治道路的核心要义，就是要（  ），贯彻中国特色社会主义法治理论。"
   },
   {
     "sourceNumber": 2,
@@ -607,7 +648,8 @@ window.questionBank = [
       "A",
       "B",
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ），三者相互联系、内在统一，是法治中国建设的三大支柱。"
   },
   {
     "sourceNumber": 3,
@@ -624,7 +666,8 @@ window.questionBank = [
       "B",
       "C",
       "D"
-    ]
+    ],
+    "displayQuestion": "中国特色社会主义法治体系是由（  ）和党内法规体系构成的统一体。"
   },
   {
     "sourceNumber": 4,
@@ -639,7 +682,8 @@ window.questionBank = [
     "answer": [
       "A",
       "B"
-    ]
+    ],
+    "displayQuestion": "习近平指出：“中国特色社会主义是（  ）全面发展的社会主义。一个没有精神力量的民族难以自立自强，一项没有文化支撑的事业难以持续长久。”"
   },
   {
     "sourceNumber": 5,
@@ -654,7 +698,8 @@ window.questionBank = [
     "answer": [
       "A",
       "B"
-    ]
+    ],
+    "displayQuestion": "举旗帜，就是要高举（  ）的旗帜，坚持不懈用习近平新时代中国特色社会主义思想武装全党、教育人民、推动工作……"
   },
   {
     "sourceNumber": 1,
@@ -668,7 +713,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "（  ）关乎旗帜、关乎道路、关乎国家政治安全，决定文化前进方向和发展道路。"
   },
   {
     "sourceNumber": 2,
@@ -682,7 +728,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "（  ）是我们立党立国、兴党兴国的根本指导思想。"
   },
   {
     "sourceNumber": 3,
@@ -696,7 +743,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）是马克思主义中国化时代化最新成果，是当今时代最现实、最鲜活的马克思主义。"
   },
   {
     "sourceNumber": 4,
@@ -710,7 +758,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）是新闻舆论工作的根本原则，要坚持正确的舆论导向"
   },
   {
     "sourceNumber": 5,
@@ -724,7 +773,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "要培育和践行社会主义核心价值观,弘扬以（  ）为源头的中国共产党人精神谱系，提高全社会文明程度，推动社会主义核心价值观融入经济社会发展和人们生产生活方方面面，更好构筑中国精神、中国价值、中国力量。"
   },
   {
     "sourceNumber": 6,
@@ -738,7 +788,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "（  ）是中华文明的智慧结晶和精华所在，是中华民族的根和魂。"
   },
   {
     "sourceNumber": 7,
@@ -752,7 +803,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "（  ）集中体现了一个国家基于文化而具有的凝聚力和生命力，以及由此产生的吸引力和影响力。"
   },
   {
     "sourceNumber": 8,
@@ -766,7 +818,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "讲好中国故事、传播好中国声音,根本在于（  ），以我为主，以理服人，以情动人。"
   },
   {
     "sourceNumber": 9,
@@ -780,7 +833,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "（  ）是坚持立党为公、执政为民的本质要求。"
   },
   {
     "sourceNumber": 10,
@@ -794,7 +848,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "（  ），消除绝对贫困，是全面建成小康社会的底线任务,是必须抓紧抓好的第一民生工程。"
   },
   {
     "sourceNumber": 1,
@@ -809,7 +864,8 @@ window.questionBank = [
     "answer": [
       "A",
       "B"
-    ]
+    ],
+    "displayQuestion": "坚持（  ）的根本方向，是决定社会主义文化事业前途命运的关键。"
   },
   {
     "sourceNumber": 2,
@@ -826,7 +882,8 @@ window.questionBank = [
       "B",
       "C",
       "D"
-    ]
+    ],
+    "displayQuestion": "要自觉把马克思主义中国化时代化最新成果贯穿研究阐释全过程，坚持以人民为中心的研究导向，自觉回答（  ），在研究解决事关党和国家全局性、根本性、关键性的重大问题上拿出真本事、取得好成果，把论文写在祖国大地上。"
   },
   {
     "sourceNumber": 3,
@@ -843,7 +900,8 @@ window.questionBank = [
       "B",
       "C",
       "D"
-    ]
+    ],
+    "displayQuestion": "100多年前，中国共产党的先驱们创建了中国共产党,形成了（  ）的伟大建党精神。"
   },
   {
     "sourceNumber": 4,
@@ -859,7 +917,8 @@ window.questionBank = [
       "A",
       "C",
       "D"
-    ]
+    ],
+    "displayQuestion": "（  ），是当代中国文艺的崇高使命。"
   },
   {
     "sourceNumber": 5,
@@ -874,7 +933,8 @@ window.questionBank = [
     "answer": [
       "A",
       "B"
-    ]
+    ],
+    "displayQuestion": "民生工作离老百姓最近，同老百姓生活最密切，（  ）是我们的第一要务。"
   },
   {
     "sourceNumber": 1,
@@ -888,7 +948,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "（  ）是关系中华民族永续发展的根本大计。"
   },
   {
     "sourceNumber": 2,
@@ -902,7 +963,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "以下思想不是中华文明的鲜明特色和独特标识的是（  ）"
   },
   {
     "sourceNumber": 3,
@@ -916,7 +978,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "习近平指出：“（  ）是最公平的公共产品，是最普惠的民生福祉。”"
   },
   {
     "sourceNumber": 4,
@@ -930,7 +993,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）把“增强绿水青山就是金山银山的意识”等写入党章。"
   },
   {
     "sourceNumber": 5,
@@ -944,7 +1008,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "习近平指出：“绿色发展，就其要义来讲，是要解决好（  ）问题。”"
   },
   {
     "sourceNumber": 6,
@@ -958,7 +1023,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "要站在对人类文明负责的高度，秉持共商共建共享的全球治理观，携手应对气候变化、海洋污染、生物保护等全球性环境问题，实现联合国（  ）可持续发展目标，扎实推动全球生态文明之路行稳致远。"
   },
   {
     "sourceNumber": 7,
@@ -972,7 +1038,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）问题是全球生态环境治理领域的突出问题，是全人类共同面临的重大挑战。"
   },
   {
     "sourceNumber": 8,
@@ -986,7 +1053,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "中国成功承办联合国《生物多样性公约》第（  ）次缔约方大会，推动国际社会达成“昆明一蒙特利尔全球生物多样性框架”等一揽子具有里程碑意义的成果,为全球生物多样性治理确定了目标、明确了途径。"
   },
   {
     "sourceNumber": 9,
@@ -1000,7 +1068,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "习近平指出：“实现中华民族伟大复兴的中国梦，保证人民安居乐业，（  ）是头等大事。”"
   },
   {
     "sourceNumber": 10,
@@ -1014,7 +1083,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "（  ）,习近平在中央国家安全委员会第一次会议上首次提出总体国家安全观，强调必须坚持总体国家安全观，走出一条中国特色国家安全道路。"
   },
   {
     "sourceNumber": 1,
@@ -1031,7 +1101,8 @@ window.questionBank = [
       "B",
       "C",
       "D"
-    ]
+    ],
+    "displayQuestion": "绿水青山既是（  ），又是（  ）。"
   },
   {
     "sourceNumber": 2,
@@ -1047,7 +1118,8 @@ window.questionBank = [
       "A",
       "B",
       "D"
-    ]
+    ],
+    "displayQuestion": "优化国土空间开发布局，严守（  ）三条红线，以国家重点生态功能区为支撑，实施全国重要生态系统保护和修复重大工程，筑牢国家生态安全屏障。"
   },
   {
     "sourceNumber": 3,
@@ -1063,7 +1135,8 @@ window.questionBank = [
       "A",
       "B",
       "D"
-    ]
+    ],
+    "displayQuestion": "强化国土空间规划和用途管控，划定落实（  ）三条控制线以及各类海域保护线。"
   },
   {
     "sourceNumber": 4,
@@ -1080,7 +1153,8 @@ window.questionBank = [
       "B",
       "C",
       "D"
-    ]
+    ],
+    "displayQuestion": "健全（  ）的生态环境保护体系。"
   },
   {
     "sourceNumber": 5,
@@ -1096,7 +1170,8 @@ window.questionBank = [
       "A",
       "B",
       "C"
-    ]
+    ],
+    "displayQuestion": "大自然是人类赖以生存发展的基本条件，（  ）是全面建设社会主义现代化国家的内在要求。"
   },
   {
     "sourceNumber": 1,
@@ -1110,7 +1185,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "总体国家安全观的关键是（  ）。"
   },
   {
     "sourceNumber": 2,
@@ -1124,7 +1200,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "要坚定不移走中国特色国家安全道路，统筹发展和安全，把维护（  ）放在首要位置，守好重点领域国家安全的主阵地、主战场，加快构建统筹各领域安全的新安全格局。"
   },
   {
     "sourceNumber": 3,
@@ -1138,7 +1215,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "（  ）是国家安全的根本。"
   },
   {
     "sourceNumber": 4,
@@ -1152,7 +1230,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "维护意识形态安全，就是要毫不动摇坚持和巩固（  ）在意识形态领域的指导地位……"
   },
   {
     "sourceNumber": 5,
@@ -1166,7 +1245,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "（  ），是全面建设社会主义现代化国家的重要内容和重要保障。"
   },
   {
     "sourceNumber": 6,
@@ -1180,7 +1260,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "聚焦保障人民安宁，坚持以（  ）为导向，更快破大案、更多破小案、更准办好案、更好控发案，切实保护人民群众人身权、财产权、人格权。"
   },
   {
     "sourceNumber": 7,
@@ -1194,7 +1275,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "发展环境越是严峻复杂，越要坚定不移（  ），健全各方面制度，完善治理体系，促进制度建设和治理效能更好转化融合。"
   },
   {
     "sourceNumber": 8,
@@ -1208,7 +1290,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "当今世界，（  ）仍然是时代主题，但并不太平。"
   },
   {
     "sourceNumber": 9,
@@ -1222,7 +1305,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "（  ）是灵魂，决定军队建设的政治方向。"
   },
   {
     "sourceNumber": 10,
@@ -1236,7 +1320,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "党的十九大提出，到（  ）把人民军队全面建成世界一流军队。"
   },
   {
     "sourceNumber": 1,
@@ -1251,7 +1336,8 @@ window.questionBank = [
     "answer": [
       "A",
       "B"
-    ]
+    ],
+    "displayQuestion": "建设（  ）和发展利益相适应的巩固国防和强大人民军队，是新时代党和国家事业发展的必然要求。"
   },
   {
     "sourceNumber": 2,
@@ -1267,7 +1353,8 @@ window.questionBank = [
       "A",
       "B",
       "C"
-    ]
+    ],
+    "displayQuestion": "习近平在2012年12月中央军委扩大会议上提出,走中国特色强军之路,为建设一支（  ）的人民军队而奋斗。"
   },
   {
     "sourceNumber": 3,
@@ -1282,7 +1369,8 @@ window.questionBank = [
     "answer": [
       "A",
       "D"
-    ]
+    ],
+    "displayQuestion": "党对人民军队的绝对领导，是（  ）。"
   },
   {
     "sourceNumber": 4,
@@ -1297,7 +1385,8 @@ window.questionBank = [
     "answer": [
       "C",
       "D"
-    ]
+    ],
+    "displayQuestion": "（  ），是治军带兵的铁律，也是建设强大军队的基本规律。"
   },
   {
     "sourceNumber": 5,
@@ -1313,7 +1402,8 @@ window.questionBank = [
       "A",
       "B",
       "D"
-    ]
+    ],
+    "displayQuestion": "在枪林弹雨的战场上，面对气焰嚣张的强大敌人，人民军队发出了“三个不相信”的英雄宣言：在革命战士面前（  ）！"
   },
   {
     "sourceNumber": 1,
@@ -1327,7 +1417,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "（  ）是中国共产党领导人民实现祖国和平统一的伟大构想。"
   },
   {
     "sourceNumber": 2,
@@ -1341,7 +1432,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "“一国两制”包含了中华文化中的（  ）理念，体现了尊重差异、求同存异的思维方式，是中华民族为世界和平与发展作出的新贡献。"
   },
   {
     "sourceNumber": 3,
@@ -1355,7 +1447,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "1987年4月13日，中葡两国政府关于澳门问题的联合声明在（  ）正式签署。"
   },
   {
     "sourceNumber": 4,
@@ -1369,7 +1462,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "高度自治不是完全自治，也不是分权，而是（  ）授予的地方事务管理权。"
   },
   {
     "sourceNumber": 5,
@@ -1383,7 +1477,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "（  ）是国家根本大法，是特别行政区制度的法律渊源。"
   },
   {
     "sourceNumber": 6,
@@ -1397,7 +1492,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "2022年12月，（  ）通过《关于〈中华人民共和国香港特别行政区维护国家安全法〉第十四条和第四十七条的解释》，及时妥善解决香港国安法实施中遇到的实际问题，确保香港国安法正确有效实施。"
   },
   {
     "sourceNumber": 7,
@@ -1411,7 +1507,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "（  ）方针是实现两岸统一的最佳方式。"
   },
   {
     "sourceNumber": 8,
@@ -1425,7 +1522,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "中国共产党致力于为中国人民谋幸福、为中华民族谋复兴，同时也致力于（  ）。"
   },
   {
     "sourceNumber": 9,
@@ -1439,7 +1537,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "提出构建人类命运共同体重大理念，提出共建“一带一路”倡议，提出全球发展倡议、全球安全倡议、全球文明倡议，深刻回答（  ）的时代课题。"
   },
   {
     "sourceNumber": 10,
@@ -1453,7 +1552,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "中国始终倡导和坚持（  ），一贯坚持独立自主的和平外交政策，从来都是维护世界和平、促进共同发展的坚定力量。"
   },
   {
     "sourceNumber": 1,
@@ -1468,7 +1568,8 @@ window.questionBank = [
     "answer": [
       "A",
       "C"
-    ]
+    ],
+    "displayQuestion": "“一国两制”的根本宗旨是（  ）。"
   },
   {
     "sourceNumber": 2,
@@ -1483,7 +1584,8 @@ window.questionBank = [
     "answer": [
       "A",
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）共同构成特别行政区的宪制基础。"
   },
   {
     "sourceNumber": 3,
@@ -1500,7 +1602,8 @@ window.questionBank = [
       "B",
       "C",
       "D"
-    ]
+    ],
+    "displayQuestion": "粤港澳大湾区是在（  ）的条件下建设的，国际上没有先例，需要大胆闯、大胆试，开出一条新路来。"
   },
   {
     "sourceNumber": 4,
@@ -1516,7 +1619,8 @@ window.questionBank = [
       "A",
       "B",
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）正以前所未有的方式展开,世界百年未有之大变局加速演进，世界进入新的动荡变革期。"
   },
   {
     "sourceNumber": 5,
@@ -1531,7 +1635,8 @@ window.questionBank = [
     "answer": [
       "A",
       "C"
-    ]
+    ],
+    "displayQuestion": "走和平发展道路是由（  ）决定的。"
   },
   {
     "sourceNumber": 1,
@@ -1545,7 +1650,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "（  ）是中国共产党的一个创举，也是中国外交的力量源泉。"
   },
   {
     "sourceNumber": 2,
@@ -1559,7 +1665,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "2015年9月，习近平在出席第七十届联合国大会一般性辩论时明确指出：“和平、发展、公平、正义、民主、自由，是（  ），也是联合国的崇高目标。”"
   },
   {
     "sourceNumber": 3,
@@ -1573,7 +1680,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "2022年4月，习近平在（  ）上提出全球安全倡议。"
   },
   {
     "sourceNumber": 4,
@@ -1587,7 +1695,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "要坚定维护以（  ）为核心的国际体系、以国际法为基础的国际秩序，维护和巩固第二次世界大战胜利成果，积极维护开放型世界经济体制，加强国际社会应对全球性挑战的能力。"
   },
   {
     "sourceNumber": 5,
@@ -1601,7 +1710,8 @@ window.questionBank = [
     },
     "answer": [
       "A"
-    ]
+    ],
+    "displayQuestion": "（  ）是党永葆生机活力、走好新的赶考之路的必由之路，是新时代党的建设的鲜明主题。"
   },
   {
     "sourceNumber": 6,
@@ -1615,7 +1725,8 @@ window.questionBank = [
     },
     "answer": [
       "D"
-    ]
+    ],
+    "displayQuestion": "（  ）是新形势下推进伟大事业、进行伟大斗争、实现伟大梦想的必然要求。"
   },
   {
     "sourceNumber": 7,
@@ -1629,7 +1740,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）是中国特色社会主义制度的最大优势，是党和国家各项事业发展的根本政治保证。"
   },
   {
     "sourceNumber": 8,
@@ -1643,7 +1755,8 @@ window.questionBank = [
     },
     "answer": [
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）是党的根本性建设。"
   },
   {
     "sourceNumber": 9,
@@ -1657,7 +1770,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "（  ）就是党的形象，关系人心向背，关系党的生死存亡。"
   },
   {
     "sourceNumber": 10,
@@ -1671,7 +1785,8 @@ window.questionBank = [
     },
     "answer": [
       "B"
-    ]
+    ],
+    "displayQuestion": "（  ）是永葆党的肌体健康的生命之源，在党和国家各种监督形式中是最根本的、第一位的。"
   },
   {
     "sourceNumber": 1,
@@ -1687,7 +1802,8 @@ window.questionBank = [
       "A",
       "B",
       "C"
-    ]
+    ],
+    "displayQuestion": "秉持（  ）理念，构建新型政党关系。"
   },
   {
     "sourceNumber": 2,
@@ -1704,7 +1820,8 @@ window.questionBank = [
       "B",
       "C",
       "D"
-    ]
+    ],
+    "displayQuestion": "“一带一路”倡议的核心内涵，是（  ）。"
   },
   {
     "sourceNumber": 3,
@@ -1719,7 +1836,8 @@ window.questionBank = [
     "answer": [
       "A",
       "B"
-    ]
+    ],
+    "displayQuestion": "（  ），是党的政治建设的首要任务。"
   },
   {
     "sourceNumber": 4,
@@ -1735,7 +1853,8 @@ window.questionBank = [
       "A",
       "B",
       "C"
-    ]
+    ],
+    "displayQuestion": "（  ）是党对领导干部提出的政治要求。"
   },
   {
     "sourceNumber": 5,
@@ -1752,6 +1871,7 @@ window.questionBank = [
       "B",
       "C",
       "D"
-    ]
+    ],
+    "displayQuestion": "勇于自我革命就要同一切影响党的先进性、弱化党的纯洁性的问题作坚决斗争，实现（  ）。"
   }
 ];
