@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>习概刷题</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="loginView" class="login-shell">
+      <section class="login-card">
+        <p class="eyebrow">Access Control</p>
+        <h1>习概刷题登录</h1>
+        <p class="login-copy">请输入学号登录。仅指定学号可进入练习页面。</p>
+        <form id="loginForm" class="login-form">
+          <label class="login-label" for="studentIdInput">学号</label>
+          <input
+            id="studentIdInput"
+            class="login-input"
+            name="studentId"
+            type="text"
+            inputmode="numeric"
+            autocomplete="off"
+            placeholder="请输入学号"
+            maxlength="13"
+          />
+          <button type="submit" class="submit-btn login-btn">进入练习</button>
+        </form>
+        <p id="loginMessage" class="login-message"></p>
+      </section>
+    </div>
+
+    <div id="appView" class="page-shell hidden">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">XiGai Practice</p>
+          <h1>习概刷题</h1>
+        </div>
+        <div class="topbar-actions">
+          <span id="studentBadge" class="student-badge"></span>
+          <button id="logoutBtn" class="ghost-btn">退出登录</button>
+          <button id="reshuffleBtn" class="ghost-btn">重新出题</button>
+          <button id="historyBtn" class="ghost-btn">历史成绩</button>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-card stat">
+          <span>题库总量</span>
+          <strong id="bankCount">120</strong>
+        </div>
+        <div class="hero-card stat">
+          <span>本次题量</span>
+          <strong id="examCount">50</strong>
+        </div>
+        <div class="hero-card stat">
+          <span>当前得分</span>
+          <strong id="liveScore">0/50</strong>
+        </div>
+        <div class="hero-card stat">
+          <span>已作答</span>
+          <strong id="answeredCount">0/50</strong>
+        </div>
+      </section>
+
+      <section class="toolbar">
+        <div class="toolbar-left">
+          <button id="prevBtn" class="nav-btn">上一题</button>
+          <div class="progress-chip" id="progressText">1/50</div>
+          <button id="nextBtn" class="nav-btn primary">下一题</button>
+        </div>
+        <div class="toolbar-right">
+          <label class="toggle">
+            <input type="checkbox" id="listModeToggle" />
+            <span>列表模式</span>
+          </label>
+          <button id="submitBtn" class="submit-btn">交卷</button>
+        </div>
+      </section>
+
+      <main id="app" class="question-stack"></main>
+    </div>
+
+    <div id="modalRoot"></div>
+
+    <script src="./questions.js"></script>
+    <script src="./app.js"></script>
+  </body>
+  </html>
