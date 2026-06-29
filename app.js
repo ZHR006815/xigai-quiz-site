@@ -56,6 +56,7 @@
       sourceNumber: question.sourceNumber,
       type: question.type,
       question: question.question,
+      displayQuestion: question.displayQuestion,
       answer: question.answer.slice(),
       options: shuffledOptions,
     };
